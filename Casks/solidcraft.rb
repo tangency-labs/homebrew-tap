@@ -1,8 +1,11 @@
 cask "solidcraft" do
-  version "0.49.1"
-  sha256 "3bc84b76422f564ae934cedce55ac498cfe8d251ea9677e59359cf3090db988e"
+  arch arm: "aarch64", intel: "x86_64"
 
-  url "https://github.com/tangency-labs/solidcraft/releases/download/v#{version}/solidcraft-#{version}-macos-universal.dmg"
+  version "0.69.2"
+  sha256 arm:   "a72bef7d9bbd3d6f231bf4d8dff99f474593d8e18ec69d69e8b7a09841e2618a",
+         intel: "4b8d24b92c872bafc96894928b91f4c9e62e2ae95a162b0c587b91743fad4984"
+
+  url "https://github.com/tangency-labs/solidcraft/releases/download/v#{version}/solidcraft-#{version}-macos-#{arch}.dmg"
   name "SolidCraft"
   desc "Open-source parametric 3D CAD"
   homepage "https://solidcraft.io/"
