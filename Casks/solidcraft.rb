@@ -1,9 +1,9 @@
 cask "solidcraft" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.76.0"
-  sha256 arm:   "230c5ff44e69400f9f8e094c8603e41e2a9c1d7554f4ef001a3d2f996af848b7",
-         intel: "bddcca59a8b4803406f8191bede57c003f1d68372d97d2d425b4c8d56aaf6a09"
+  version "0.77.0"
+  sha256 arm:   "bfb1d0ab0eb0ddb6dbeee973468831397ac67cb3cc8ed788aa06e043ca66d905",
+         intel: "149442bb4b33f019e8b5ea97d5db8eb06aad112d75a8498ca51f28ef28388e1c"
 
   url "https://github.com/tangency-labs/solidcraft/releases/download/v#{version}/solidcraft-#{version}-macos-#{arch}.dmg"
   name "SolidCraft"
